@@ -19,7 +19,7 @@ The application allows users to create accounts, log in, browse products, manage
 ### Backend
 - Node.js
 - Express.js
-- MongoDB
+- MySQL
 - Mongoose
 - JWT (JSON Web Token)
 - Bcrypt
