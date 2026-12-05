@@ -1,6 +1,6 @@
 # Fullstack Web Application
 
-A fullstack e-commerce web application built with **React.js** for the frontend and **Node.js, Express.js, and MongoDB** for the backend.
+A fullstack e-commerce web application built with **React.js** for the frontend and **Node.js, Express.js, and MySQL** for the backend.
 
 ## Project Overview
 
@@ -20,7 +20,6 @@ The application allows users to create accounts, log in, browse products, manage
 - Node.js
 - Express.js
 - MySQL
-- Mongoose
 - JWT (JSON Web Token)
 - Bcrypt
 - CORS
@@ -30,7 +29,7 @@ The application allows users to create accounts, log in, browse products, manage
 
 ### User Features
 - User registration and login
-- Browse and view product details
+- Browse products and view product details
 - Add and remove products from the wishlist
 - Add and remove products from the shopping basket
 - Search and filter products
@@ -47,6 +46,6 @@ The application allows users to create accounts, log in, browse products, manage
 
 The admin panel is accessible only to users with an admin role.
 
-**Admin login credentials:**
+**Admin Login Credentials:**
 
-Add the admin credentials here if they are safe to share. Never publish real passwords, API keys, or other sensitive information in a public repository.
+Admin credentials are not included in this repository for security reasons.
